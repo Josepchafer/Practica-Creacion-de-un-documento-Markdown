@@ -40,3 +40,17 @@ Es un proceso sencillo que puedes hacer en casa en menos de 30 minutos si sigues
 |PC de sobremesa estándar|Punto central|Tamaño de un guisante pequeño|
 |Procesador grande / Workstation|Equis (X) o 5 puntos|Líneas finas sin llegar a los bordes|
 |Portátil (chip descubierto)|Extendida con espátula|Capa muy fina cubriendo todo el cristal|
+
+
+## Comprobación de temperatura en terminal (Linux)
+
+Si utilizas un sistema operativo basado en Linux, puedes instalar y ejecutar la herramienta de sensores desde la terminal para verificar que las temperaturas en reposo rondan los 35 °C - 45 °C:
+
+```
+sudo apt update && sudo apt install lm-sensors -y
+sensors 
+```
+
+Puedes consultar comparativas actualizadas de rendimiento térmico en la web oficial de [TechPowerUp](https://www.techpowerup.com/).
+
+![Imagen: Aplicación de pasta térmica en el procesador](https://www.google.com/imgres?q=como%20aplicar%20pasta%20termica&imgurl=https%3A%2F%2Fwww.wikihow.com%2Fimages_en%2Fthumb%2Fb%2Fb5%2FApply-Thermal-Paste-Step-4-Version-2.jpg%2Fv4-460px-Apply-Thermal-Paste-Step-4-Version-2.jpg&imgrefurl=https%3A%2F%2Fes.wikihow.com%2Faplicar-pasta-t%25C3%25A9rmica&docid=Hk3mRGK_jQ4WuM&tbnid=TSmrrDMGwGUU5M&vet=12ahUKEwir_aaMqrSYAxUqP_sDHeSKG3kQnPAOegUIsAEQAA..i&w=460&h=325&hcb=2&ved=2ahUKEwir_aaMqrSYAxUqP_sDHeSKG3kQnPAOegUIsAEQAA)
