@@ -54,3 +54,5 @@ sensors
 Puedes consultar comparativas actualizadas de rendimiento térmico en la web oficial de [TechPowerUp](https://www.techpowerup.com/).
 
 ![Aplicación de pasta térmica en el procesador](https://hardzone.es/app/uploads-hardzone.es/2021/02/Pasta-termica-1.jpg?x=800&y=470&quality=80)
+
+<!-- Esto no lo veras pero creo que lo tengo que poner -->
