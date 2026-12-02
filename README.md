@@ -53,4 +53,4 @@ sensors
 
 Puedes consultar comparativas actualizadas de rendimiento térmico en la web oficial de [TechPowerUp](https://www.techpowerup.com/).
 
-![Imagen: Aplicación de pasta térmica en el procesador](https://www.google.com/imgres?q=como%20aplicar%20pasta%20termica&imgurl=https%3A%2F%2Fwww.wikihow.com%2Fimages_en%2Fthumb%2Fb%2Fb5%2FApply-Thermal-Paste-Step-4-Version-2.jpg%2Fv4-460px-Apply-Thermal-Paste-Step-4-Version-2.jpg&imgrefurl=https%3A%2F%2Fes.wikihow.com%2Faplicar-pasta-t%25C3%25A9rmica&docid=Hk3mRGK_jQ4WuM&tbnid=TSmrrDMGwGUU5M&vet=12ahUKEwir_aaMqrSYAxUqP_sDHeSKG3kQnPAOegUIsAEQAA..i&w=460&h=325&hcb=2&ved=2ahUKEwir_aaMqrSYAxUqP_sDHeSKG3kQnPAOegUIsAEQAA)
+![Aplicación de pasta térmica en el procesador](https://hardzone.es/app/uploads-hardzone.es/2021/02/Pasta-termica-1.jpg?x=800&y=470&quality=80)
