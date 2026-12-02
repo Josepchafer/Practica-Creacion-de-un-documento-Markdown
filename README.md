@@ -16,7 +16,7 @@ Es un proceso sencillo que puedes hacer en casa en menos de 30 minutos si sigues
 
 - Espátula de plástico (opcional, muchas pastas ya la incluyen).
 
-***Advertencia de seguridad:*** Antes de abrir el equipo, apágalo por completo, desconecta el cable de alimentación (y la batería si es un portátil accesible) y pulsa el botón de encendido durante 5 segundos para descargar la electricidad estática residual.
+***Advertencia de seguridad:*** Antes de abrir el equipo, apágalo por completo, desconecta el cable de alimentación (y la batería si es un portátil accesible) y pulsa el botón de encendido durante 5 segundos para descargar la electricidad estática residual
 
 
 
@@ -53,6 +53,5 @@ sensors
 
 Puedes consultar comparativas actualizadas de rendimiento térmico en la web oficial de [TechPowerUp](https://www.techpowerup.com/).
 
-![Aplicación de pasta térmica en el procesador](https://hardzone.es/app/uploads-hardzone.es/2021/02/Pasta-termica-1.jpg?x=800&y=470&quality=80)
-
-<!-- Esto no lo veras pero creo que lo tengo que poner -->
+![Aplicación de pasta térmica en el procesador](https://hardzone.es/app/uploads-hardzone.es/2021/02/Pasta-termica-1.jpg?x=800&y=470&quality=80) [//]: # (No sabia si se podia hacer esto bien pero me gusta como ha quedado.)
+[//]: # (El texto es un texto plano generado con gemini, está modificado por mi, Josep Cháfer)
